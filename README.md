@@ -51,35 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 345 · **Merged PRs**: 19322 · **Open PRs**: 233 · **Closed issues**: 12595 · **Open issues**: 3260 · **Commits**: 138531
+- **Releases**: 345 · **Merged PRs**: 19325 · **Open PRs**: 232 · **Closed issues**: 12595 · **Open issues**: 3260 · **Commits**: 138535
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 7 | 201 | 66 | 22 | 34 | 592 |
-| last60d | 2026-09-29 | 10 | 388 | 90 | 56 | 57 | 1220 |
-| 90d | 2026-08-30 | 14 | 578 | 115 | 88 | 100 | 1820 |
-| last180d | 2026-06-01 | 23 | 1162 | 149 | 196 | 185 | 4058 |
-| 360d | 2025-12-03 | 40 | 2405 | 194 | 512 | 425 | 8969 |
-| last720d | 2024-12-08 | 72 | 4718 | 225 | 1320 | 934 | 17811 |
-
-## Distribution status
-
-Reported by **325** distros on [repology.org](https://repology.org/project/gradle). **8** are ✅ on the latest upstream release, **131** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `5.6.4` | ⚠️ outdated |
-| Debian 14 | `5.6.4` | ⚠️ outdated |
-| Debian 13 | `4.4.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.4.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `4.4.1` | ⚠️ outdated |
-| Arch | `9.9.0` | ⚠️ outdated |
-| Homebrew | `9.9.2` | ⚠️ outdated |
-| Nix unstable | `8.14.8` | 🪦 legacy |
-| Void | `8.11.1` | ⚠️ outdated |
-| Alpine edge | `8.14.4` | ⚠️ outdated |
+| 30d | 2026-10-30 | 7 | 191 | 64 | 19 | 34 | 437 |
+| last60d | 2026-09-30 | 10 | 386 | 88 | 55 | 56 | 1104 |
+| 90d | 2026-08-31 | 14 | 573 | 113 | 87 | 100 | 1696 |
+| last180d | 2026-06-02 | 23 | 1156 | 147 | 192 | 183 | 3855 |
+| 360d | 2025-12-04 | 40 | 2401 | 193 | 510 | 425 | 8706 |
+| last720d | 2024-12-09 | 72 | 4717 | 224 | 1315 | 932 | 17811 |
 
 ## Improve this data
 
@@ -90,4 +73,4 @@ Install metadata for gradle lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:21:25Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:40:55Z._
