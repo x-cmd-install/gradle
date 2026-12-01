@@ -14,25 +14,25 @@ x install gradle
 
 ## Code insight
 
-Total: **1,783,031** lines of code across **22780** files in the top 5 languages.
+Total: **1,784,196** lines of code across **22786** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Groovy | 903,357 | 122,149 | 166,106 | 6749 |
-| Java | 573,482 | 292,810 | 126,598 | 11755 |
-| Kotlin | 164,419 | 38,884 | 32,474 | 3805 |
-| AsciiDoc | 61,876 | 3,722 | 22,522 | 343 |
+| Groovy | 904,097 | 122,211 | 166,253 | 6752 |
+| Java | 573,853 | 292,865 | 126,627 | 11757 |
+| Kotlin | 164,446 | 38,887 | 32,480 | 3805 |
+| AsciiDoc | 61,902 | 3,746 | 22,531 | 344 |
 | CHeader | 42,093 | 17,755 | 6,517 | 128 |
 
 ## OpenSSF Scorecard
 
-Overall score: **4.5 / 10**
+Overall score: **4.6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 5/11 approved changesets -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Signed-Releases** (-1/10) — no releases found
 
 ## Source
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v9.9.3` (2026-11-27)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 18,959 · **Forks**: 5,255 · **Open issues**: 15,856 · **Contributors**: 897
+- **Stars**: 18,962 · **Forks**: 5,255 · **Open issues**: 15,858 · **Contributors**: 897
 
 ## Totals (cumulative)
 
-- **Releases**: 345 · **Merged PRs**: 19328 · **Open PRs**: 232 · **Closed issues**: 12595 · **Open issues**: 3261 · **Commits**: 138540
+- **Releases**: 345 · **Merged PRs**: 19350 · **Open PRs**: 244 · **Closed issues**: 12598 · **Open issues**: 3260 · **Commits**: 138614
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 6 | 192 | 63 | 18 | 35 | 442 |
-| last60d | 2026-10-01 | 10 | 384 | 87 | 53 | 57 | 1109 |
-| 90d | 2026-09-01 | 14 | 568 | 113 | 86 | 100 | 1701 |
-| last180d | 2026-06-03 | 23 | 1148 | 147 | 191 | 183 | 3860 |
-| 360d | 2025-12-05 | 40 | 2395 | 193 | 510 | 425 | 8711 |
-| last720d | 2024-12-10 | 72 | 4713 | 224 | 1313 | 931 | 17790 |
+| 30d | 2026-11-01 | 6 | 214 | 75 | 19 | 35 | 516 |
+| last60d | 2026-10-02 | 10 | 403 | 98 | 53 | 57 | 1183 |
+| 90d | 2026-09-02 | 14 | 588 | 123 | 88 | 97 | 1775 |
+| last180d | 2026-06-04 | 23 | 1166 | 159 | 193 | 179 | 3934 |
+| 360d | 2025-12-06 | 40 | 2412 | 205 | 511 | 423 | 8785 |
+| last720d | 2024-12-11 | 72 | 4725 | 236 | 1310 | 927 | 17838 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for gradle lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:11:09Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:56:11Z._
