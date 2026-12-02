@@ -2,30 +2,30 @@ about:
   description: "Adaptable, fast automation for all"
   license: Apache-2.0
   homepage: https://gradle.org
-  head: 5002fb3
+  head: f8caa5a
   archived: false
   latestVersion: "v9.9.3"
   latestRelease: "v9.9.3"
   latestPrerelease: "v9.9.0-RC1"
-  collectedAt: 2026-12-01T17:54:16Z
+  collectedAt: 2026-12-02T22:35:16Z
 timeline:
   created: 2009-09-09
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 2026-11-27
   lastRelease: 2026-11-27
   lastPrerelease: 2026-10-30
 popularity:
-  star: 18962
+  star: 18965
   watcher: 527
-  fork: 5255
+  fork: 5258
   release: 345
-  contributor: 897
-  pullRequest: 23477
-  issue: 15858
+  contributor: 898
+  pullRequest: 23496
+  issue: 15861
 language:
-  Groovy: 40427322
-  Java: 35603626
-  Kotlin: 6629710
+  Groovy: 40431564
+  Java: 35603739
+  Kotlin: 6629413
   C++: 888505
   JavaScript: 80304
   Shell: 21876
@@ -38,86 +38,86 @@ language:
   Python: 58
   Brainfuck: 48
   B: 6
-totalBytes: 83699990
+totalBytes: 83704048
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 6
-    mergedPR: 214
-    openPR: 75
-    closedIssue: 19
-    openIssue: 35
-    commit: 516
+    mergedPR: 215
+    openPR: 80
+    closedIssue: 18
+    openIssue: 37
+    commit: 552
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 10
-    mergedPR: 403
-    openPR: 98
-    closedIssue: 53
-    openIssue: 57
-    commit: 1183
+    mergedPR: 412
+    openPR: 100
+    closedIssue: 54
+    openIssue: 59
+    commit: 1220
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 14
-    mergedPR: 588
-    openPR: 123
-    closedIssue: 88
+    mergedPR: 598
+    openPR: 125
+    closedIssue: 89
     openIssue: 97
-    commit: 1775
+    commit: 1812
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 23
-    mergedPR: 1166
-    openPR: 159
+    mergedPR: 1168
+    openPR: 161
     closedIssue: 193
-    openIssue: 179
-    commit: 3934
+    openIssue: 180
+    commit: 3972
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 40
-    mergedPR: 2412
-    openPR: 205
-    closedIssue: 511
-    openIssue: 423
-    commit: 8785
+    mergedPR: 2422
+    openPR: 207
+    closedIssue: 510
+    openIssue: 425
+    commit: 8823
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 72
-    mergedPR: 4725
-    openPR: 236
-    closedIssue: 1310
-    openIssue: 927
-    commit: 17838
+    mergedPR: 4732
+    openPR: 238
+    closedIssue: 1308
+    openIssue: 929
+    commit: 17856
 total:
   release: 345
-  mergedPR: 19350
-  openPR: 244
-  closedIssue: 12598
-  openIssue: 3260
-  commit: 138614
+  mergedPR: 19364
+  openPR: 245
+  closedIssue: 12600
+  openIssue: 3261
+  commit: 138653
 ---
 path: /home/runner/.x-repo/github.com/gradle/gradle
-collectedAt: 2026-12-01T17:55:39Z
+collectedAt: 2026-12-02T22:36:45Z
 loc:
   Groovy:
-    code: 904097
-    comments: 122211
-    blanks: 166253
-    files: 6752
+    code: 904170
+    comments: 122229
+    blanks: 166268
+    files: 6753
   Java:
-    code: 573853
-    comments: 292865
+    code: 573863
+    comments: 292850
     blanks: 126627
-    files: 11757
+    files: 11756
   Kotlin:
-    code: 164446
-    comments: 38887
-    blanks: 32480
+    code: 164439
+    comments: 38881
+    blanks: 32477
     files: 3805
   AsciiDoc:
-    code: 61902
+    code: 61908
     comments: 3746
-    blanks: 22531
+    blanks: 22533
     files: 344
   CHeader:
     code: 42093
@@ -125,7 +125,7 @@ loc:
     blanks: 6517
     files: 128
   Xml:
-    code: 22750
+    code: 22749
     comments: 5085
     blanks: 585
     files: 757
@@ -261,13 +261,13 @@ loc:
     files: 67
   Text:
     code: 0
-    comments: 15780
+    comments: 15779
     blanks: 812
     files: 250
 total:
-  code: 1784835
-  comments: 502230
-  blanks: 359434
+  code: 1784916
+  comments: 502226
+  blanks: 359448
   files: 25305
 ---
 date: "2026-11-30"
