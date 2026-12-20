@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 18,981 · **Forks**: 5,228 · **Open issues**: 15,939 · **Contributors**: 903
+- **Stars**: 18,982 · **Forks**: 5,227 · **Open issues**: 15,941 · **Contributors**: 903
 
 ## Totals (cumulative)
 
-- **Releases**: 347 · **Merged PRs**: 19516 · **Open PRs**: 265 · **Closed issues**: 12706 · **Open issues**: 3233 · **Commits**: 139251
+- **Releases**: 347 · **Merged PRs**: 19516 · **Open PRs**: 268 · **Closed issues**: 12706 · **Open issues**: 3235 · **Commits**: 139251
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 5 | 224 | 101 | 19 | 75 | 824 |
-| last60d | 2026-10-20 | 9 | 463 | 129 | 57 | 104 | 1645 |
-| 90d | 2026-09-20 | 14 | 625 | 147 | 98 | 125 | 2146 |
-| last180d | 2026-06-22 | 22 | 1216 | 181 | 208 | 220 | 4230 |
-| 360d | 2025-12-24 | 42 | 2477 | 226 | 553 | 415 | 9118 |
-| last720d | 2024-12-29 | 71 | 4810 | 257 | 1367 | 903 | 18192 |
+| 30d | 2026-11-20 | 3 | 215 | 102 | 18 | 77 | 666 |
+| last60d | 2026-10-21 | 9 | 451 | 131 | 53 | 103 | 1431 |
+| 90d | 2026-09-21 | 14 | 619 | 147 | 97 | 125 | 2022 |
+| last180d | 2026-06-23 | 22 | 1201 | 184 | 205 | 220 | 4001 |
+| 360d | 2025-12-25 | 41 | 2472 | 229 | 553 | 415 | 9072 |
+| last720d | 2024-12-30 | 71 | 4807 | 260 | 1367 | 904 | 18192 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for gradle lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:21:00Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:00:05Z._
