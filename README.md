@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v8.14.9` (2026-12-10)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-26
 
 ## Popularity
 
-- **Stars**: 18,989 · **Forks**: 5,211 · **Open issues**: 15,944 · **Contributors**: 905
+- **Stars**: 18,990 · **Forks**: 5,210 · **Open issues**: 15,946 · **Contributors**: 905
 
 ## Totals (cumulative)
 
-- **Releases**: 347 · **Merged PRs**: 19574 · **Open PRs**: 277 · **Closed issues**: 12724 · **Open issues**: 3220 · **Commits**: 139517
+- **Releases**: 347 · **Merged PRs**: 19575 · **Open PRs**: 279 · **Closed issues**: 12724 · **Open issues**: 3222 · **Commits**: 139519
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 3 | 222 | 114 | 23 | 72 | 925 |
-| last60d | 2026-10-27 | 9 | 460 | 141 | 52 | 97 | 1696 |
-| 90d | 2026-09-27 | 12 | 639 | 156 | 88 | 117 | 2288 |
-| last180d | 2026-06-29 | 21 | 1208 | 199 | 203 | 214 | 4267 |
-| 360d | 2025-12-31 | 41 | 2512 | 243 | 557 | 403 | 9338 |
-| last720d | 2025-01-05 | 71 | 4851 | 269 | 1376 | 889 | 18406 |
+| 30d | 2026-11-27 | 3 | 212 | 112 | 22 | 70 | 671 |
+| last60d | 2026-10-28 | 9 | 454 | 143 | 50 | 98 | 1461 |
+| 90d | 2026-09-28 | 12 | 634 | 157 | 88 | 118 | 2181 |
+| last180d | 2026-06-30 | 21 | 1197 | 201 | 203 | 215 | 4052 |
+| 360d | 2026-01-01 | 41 | 2511 | 245 | 555 | 404 | 9265 |
+| last720d | 2025-01-06 | 71 | 4848 | 271 | 1376 | 890 | 18394 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for gradle lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:48:36Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:56:24Z._
